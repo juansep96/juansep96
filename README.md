@@ -1,7 +1,5 @@
 <div align="center">
 
-
-
 **Full Stack Architect · Polyglot Backend · IA & Automatización**
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=18&pause=1400&color=0D9488&center=true&vCenter=true&width=640&height=42&lines=Dise%C3%B1o%2C+lidero+y+entrego+en+producci%C3%B3n.;SaaS+multi-tenant+en+5+pa%C3%ADses.;Bots+con+LLM+que+atienden+y+venden+solos.;Del+modelo+de+datos+al+deploy." alt="tagline" />
